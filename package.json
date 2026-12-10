@@ -14,8 +14,8 @@
     "release": "pnpm --filter @orbitdesign/ui build && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "turbo": "^2.11.13"
+    "@changesets/cli": "^3.1.0",
+    "turbo": "^2.11.14"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
